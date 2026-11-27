@@ -160,13 +160,8 @@ react 19.3.1, react-dom 19.3.1, scheduler 0.28.0
 @tauri-apps/api 2.12.4
 
 ## Python analysis engine (in release builds with the engine)
-The analysis engine is SP-404 LEARN's Python sidecar, frozen with PyInstaller. License texts are in `licenses/engine/` (shipped inside the app as `licenses/`):
-attrs-26.1.0, certifi, demucs, einops, jsonschema-4.26.0, julius, markupsafe-3.0.3, numpy-2.5.3, openssl, python, pyyaml, scipy, torch-2.14.1, tqdm-4.70.1, zstd.
+The analysis engine is SP-404 LEARN's Python sidecar (<https://github.com/PUNKPOZER/sp404-learn>), frozen with PyInstaller. The full licence texts of what is frozen into it are in `licenses/engine/` (shipped inside the app as `licenses/`), written by `scripts/gen-engine-licenses.py`:
+attrs-26.1.0, certifi-2026.11.20, demucs-4.1.0, einops-0.8.2, jsonschema-4.26.0, jsonschema_specifications-2025.9.1, julius-0.2.8, llvm-libomp-and-libcxx, markupsafe-3.0.3, numpy-2.5.3, onnxruntime-1.30.0, openssl, pyinstaller-6.22.3, python, pyyaml-6.0.4, referencing-0.37.0, rpds_py-2026.9.1, scipy-1.18.1, setuptools-84.2.1, torch-2.14.1, torchaudio-2.11.0, tqdm-4.70.1, zstd.
 
-Also in the engine, **named here without their full text** (not found on the build machine):
-* torchaudio — BSD-2-Clause — <https://github.com/pytorch/audio/blob/main/LICENSE>
-* ONNX Runtime — MIT — <https://github.com/microsoft/onnxruntime/blob/main/LICENSE>
-* referencing, jsonschema-specifications, rpds-py — MIT — <https://github.com/python-jsonschema/referencing>, <https://github.com/python-jsonschema/jsonschema-specifications>, <https://github.com/crate-py/rpds>
-* LLVM libomp and libc++ — Apache-2.0 WITH LLVM-exception — <https://github.com/llvm/llvm-project/blob/main/LICENSE.TXT>
-* PyInstaller bootloader — GPL-2.0-or-later with the PyInstaller exception, which allows distributing the frozen program under any licence — <https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt>
-* HT-Demucs model weights (Meta) — MIT, the demucs licence
+* The PyInstaller bootloader is GPL-2.0-or-later with an exception that allows distributing the frozen program under any licence (see its text).
+* HT-Demucs model weights (Meta) are under the MIT licence of demucs.
