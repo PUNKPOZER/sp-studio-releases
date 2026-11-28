@@ -1,3 +1,4 @@
+<img width="1280" height="796" alt="photo_2026-11-28 20 01 00" src="https://github.com/user-attachments/assets/3118034b-a0d3-411a-b796-a90d754355ed" />
 # SP STUDIO — скачать
 
 Рабочая станция для Roland SP-404MKII на Mac. Здесь лежат только готовые сборки и обновления.
